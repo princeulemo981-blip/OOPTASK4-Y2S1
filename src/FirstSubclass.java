@@ -1,4 +1,4 @@
-public class FirstSubclass {
+public class FirstSubclass extends Base{
 
     int c=50;
     int d=60;
